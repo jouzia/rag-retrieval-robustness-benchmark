@@ -1,4 +1,4 @@
-# Effects of Appended Distractor Context on RAG Answer Quality and Generation Latency
+# Effects of Appended Distractor Context on RAG Answer Quality and Generation Latency 
 
 **Author:** Shaik Jouzia Afreen H  
 **Area:** Retrieval-Augmented Generation (RAG), information retrieval, NLP
